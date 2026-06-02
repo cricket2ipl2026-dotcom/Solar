@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vidya Computer Institute and Cyber</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    color:#333;
+}
+
+/* Header */
+header{
+    background:#0d47a1;
+    color:white;
+    padding:15px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ffd54f;
+}
+
+/* Hero */
+.hero{
+    height:90vh;
+    background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.hero-content h1{
+    font-size:55px;
+    margin-bottom:15px;
+}
+
+.hero-content p{
+    font-size:20px;
+    margin-bottom:25px;
+}
+
+.btn{
+    display:inline-block;
+    background:#ff9800;
+    color:white;
+    padding:12px 28px;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#fb8c00;
+}
+
+/* Sections */
+section{
+    padding:70px 8%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:36px;
+    color:#0d47a1;
+    margin-bottom:40px;
+}
+
+/* About */
+.about{
+    display:flex;
+    flex-wrap:wrap;
+    gap:30px;
+    align-items:center;
+}
+
+.about img{
+    width:100%;
+    max-width:450px;
+    border-radius:15px;
+}
+
+.about-text{
+    flex:1;
+}
+
+/* Cards */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#0d47a1;
+    margin-bottom:10px;
+}
+
+/* Contact */
+.contact{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    border-radius:20px;
+}
+
+.contact p{
+    margin:10px 0;
+}
+
+/* Footer */
+footer{
+    background:#082567;
+    color:white;
+    text-align:center;
+    padding:18px;
+    margin-top:30px;
+}
+
+@media(max-width:768px){
+    header{
+        flex-direction:column;
+    }
+
+    nav{
+        margin-top:10px;
+    }
+
+    .hero-content h1{
+        font-size:38px;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">Vidya Computer Institute & Cyber</div>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Welcome to Vidya Computer Institute & Cyber</h1>
+        <p>Learn Skills • Build Career • Digital Services Under One Roof</p>
+        <a href="#courses" class="btn">Explore Courses</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Us</h2>
+    <div class="about">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt="">
+        <div class="about-text">
+            <h3>Quality Computer Education & Cyber Services</h3>
+            <p>
+                Vidya Computer Institute & Cyber provides quality computer
+                education and modern cyber services. Our mission is to help
+                students and professionals improve digital skills and achieve
+                success.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="courses">
+    <h2 class="section-title">Our Courses</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Basic Computer</h3>
+            <p>Computer fundamentals, typing and office work.</p>
+        </div>
+
+        <div class="card">
+            <h3>MS Office</h3>
+            <p>Word, Excel, PowerPoint and professional office skills.</p>
+        </div>
+
+        <div class="card">
+            <h3>Graphic Design</h3>
+            <p>Photoshop, Canva and creative design training.</p>
+        </div>
+
+        <div class="card">
+            <h3>Web Development</h3>
+            <p>HTML, CSS and website design basics.</p>
+        </div>
+    </div>
+</section>
+
+<section id="services">
+    <h2 class="section-title">Cyber Services</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Online Form Fill-up</h3>
+            <p>Government and online application support.</p>
+        </div>
+
+        <div class="card">
+            <h3>Printing & Scanning</h3>
+            <p>Fast printing, photocopy and scanning services.</p>
+        </div>
+
+        <div class="card">
+            <h3>Internet & Email</h3>
+            <p>Internet browsing and email assistance.</p>
+        </div>
+
+        <div class="card">
+            <h3>Document Services</h3>
+            <p>Lamination, CV making and documentation support.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="contact">
+        <h2 class="section-title" style="color:white;">Contact Us</h2>
+        <p>📍 Your Location, Nepal</p>
+        <p>📞 +977-98XXXXXXXX</p>
+        <p>📧 vidyacomputer@gmail.com</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Vidya Computer Institute & Cyber | All Rights Reserved
+</footer>
+
+</body>
+              </html>
